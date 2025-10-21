@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/descripcionTarea"
+        android:title="@string/menuDescripcion" />
+    <item
+        android:id="@+id/editarTarea"
+        android:title="@string/menuEditar" />
+    <item
+        android:id="@+id/borrarTarea"
+        android:title="@string/menuBorrar" />
+</menu>

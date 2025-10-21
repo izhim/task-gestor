@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:title="@string/catVisualizacion"
+        app:icon="@drawable/visualizacion">
+
+        <SwitchPreference
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:defaultValue="true"
+            android:title="@string/menuSwitchTema"
+            app:key="tema"
+            app:summaryOff="@string/menuSwitchOscuro"
+            app:summaryOn="@string/menuSwitchClaro" />
+        <CheckBoxPreference
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:defaultValue="false"
+            android:title="@string/menuChkContraste"
+            app:key="contraste" />
+
+        <ListPreference
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:defaultValue="2"
+            android:title="@string/menuTamFuente"
+            app:entries="@array/tam_fuente"
+            app:entryValues="@array/valores_fuente"
+            app:key="fuente"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:title="@string/catOrdenacion"
+        app:icon="@drawable/ordenacion">
+
+        <ListPreference
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:defaultValue="2"
+            android:title="@string/menuCriterio"
+            app:entries="@array/criterio_ordenacion"
+            app:entryValues="@array/valores_criterio"
+            app:key="criterio"
+            app:useSimpleSummaryProvider="true" />
+        <SwitchPreference
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:defaultValue="true"
+            android:title="@string/menu_orden"
+            app:key="orden"
+            app:summaryOff="@string/menu_orden_desc"
+            app:summaryOn="@string/menu_orden_asc" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:title="@string/catAlmacenamiento"
+        app:icon="@drawable/almacenamiento">
+
+        <CheckBoxPreference
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:defaultValue="false"
+            android:title="@string/menu_sd"
+            app:key="sd" />
+        <EditTextPreference
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:defaultValue="0"
+            android:digits="0123456789"
+            android:selectAllOnFocus="true"
+            android:singleLine="true"
+            android:title="@string/menu_limpieza"
+            app:key="limpieza"
+            app:useSimpleSummaryProvider="true" />
+        <SwitchPreference
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:defaultValue="false"
+            android:title="@string/menu_bd"
+            app:key="bd"
+            app:summaryOff="@string/menu_bd_int"
+            app:summaryOn="@string/menu_bd_ext" />
+        <PreferenceCategory
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:title="@string/catBDExterna"
+            app:dependency="bd"
+            app:icon="@drawable/basedatos">
+
+            <EditTextPreference
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:defaultValue="bd"
+                android:selectAllOnFocus="true"
+                android:singleLine="true"
+                android:title="@string/menu_nombrebd"
+                app:key="nombrebd"
+                app:useSimpleSummaryProvider="true" />
+            <EditTextPreference
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:defaultValue="10.0.2.2"
+                android:selectAllOnFocus="true"
+                android:singleLine="true"
+                android:title="@string/menu_ip"
+                app:key="ip"
+                app:useSimpleSummaryProvider="true" />
+            <EditTextPreference
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:defaultValue="1001"
+                android:selectAllOnFocus="true"
+                android:singleLine="true"
+                android:title="@string/menu_puerto"
+                app:key="puerto"
+                app:useSimpleSummaryProvider="true" />
+            <EditTextPreference
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:defaultValue="usuario"
+                android:selectAllOnFocus="true"
+                android:singleLine="true"
+                android:title="@string/menu_usuario"
+                app:key="usuario"
+                app:useSimpleSummaryProvider="true" />
+            <EditTextPreference
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:inputType="textPassword"
+                android:selectAllOnFocus="true"
+                android:singleLine="true"
+                android:title="@string/menu_password"
+                app:key="password" />
+        </PreferenceCategory>
+    </PreferenceCategory>
+    <Preference
+        android:key="preferencias"
+        android:layout_width="match_parent"
+        android:widgetLayout="@layout/boton_preferencias" />
+</PreferenceScreen>

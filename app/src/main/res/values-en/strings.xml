@@ -1,0 +1,122 @@
+<resources>
+    <string name="blank">Enter a value</string>
+    <string name="app_name">Carrillo_Huete_JoseAntonio_PMDM02_Task</string>
+    <string name="txBienvenida">Your tasks, your pace, your success</string>
+    <string name="btEmpezar">START</string>
+    <string name="trasstarea">TrassTask</string>
+    <string name="tvTextoDias">days</string>
+    <string name="tvQuedan">Remaining:</string>
+    <string name="itAcerca">About...</string>
+    <string name="itSalir">Exit</string>
+    <string name="itTarea">Add Task</string>
+    <string name="stNombreCentro">I.E.S. Trassierra</string>
+    <string name="stAutor">Author: José Antonio Carrillo Huete</string>
+    <string name="stAnio">2023</string>
+    <string name="stTituloAddTarea">Add Task</string>
+    <string name="stIntroducirTitulo">"Title: "</string>
+    <string name="stFechaCreacion">"Creation date: "</string>
+    <string name="stFechaObjetivo">"Due date: "</string>
+    <string name="stProgreso">"Progress: "</string>
+    <string name="stFecha">"dd/mm/yyyy"</string>
+
+    <string-array name="progresoArray">
+        <item>Not started</item>
+        <item>Started</item>
+        <item>Advanced</item>
+        <item>Nearly finished</item>
+        <item>Finished</item>
+    </string-array>
+
+    <string name="stPrioritaria">"Priority"</string>
+    <string name="btSiguiente">"Next "</string>
+    <string name="menuDescripcion">Detail</string>
+    <string name="menuEditar">Edit</string>
+    <string name="menuBorrar">Delete</string>
+    <string name="btnCerrar">Close</string>
+    <string name="stTituloBorrado">Delete Task</string>
+    <string name="stConfirmar">Confirm</string>
+    <string name="msgConfirmar">Are you sure you want to delete the task?</string>
+    <string name="stCancelar">Cancel</string>
+    <string name="stAceptar">Accept</string>
+    <string name="stEliminada">Task deleted: </string>
+    <string name="excNoImplementado">must implement OnTaskSaveListener</string>
+
+    <!-- MENSAJES LANZADOS -->
+    <string name="msgFaltaTitulo">You must enter the task title</string>
+    <string name="msgFaltaFechaObjetivo">You must enter a due date for the task</string>
+    <string name="msgFaltaDescripcion">You must add a description to the task</string>
+    <string name="msgFechaInvalida">The due date cannot be earlier than the creation date</string>
+    <string name="msgGuardadoCorrecto">Data saved successfully</string>
+    <string name="msgSinTareasDisponibles">No tasks available</string>
+    <string name="msgDespedida">See you soon!</string>
+    <string name="btVolver">Back</string>
+    <string name="btGuardar">Save</string>
+    <string name="title_activity_preferencias">Preferences</string>
+
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+    <string name="catVisualizacion">Display</string>
+    <string name="catOrdenacion">Sorting</string>
+    <string name="catAlmacenamiento">Storage</string>
+    <string name="catBDExterna">External Database</string>
+    <string name="menuSwitchTema">Theme</string>
+    <string name="menuSwitchClaro">Light</string>
+    <string name="menuSwitchOscuro">Dark</string>
+    <string name="menuChkContraste">High Contrast</string>
+    <string name="menuTamFuente">Font Size</string>
+    <string name="menuCriterio">Sorting Criteria</string>
+    <string name="menu_orden">Order</string>
+    <string name="menu_orden_asc">Asc</string>
+    <string name="menu_orden_desc">Desc</string>
+    <string name="menu_sd">SD Card</string>
+    <string name="menu_limpieza">File Cleaning</string>
+    <string name="menu_bd">Database</string>
+    <string name="menu_bd_ext">ext</string>
+    <string name="menu_bd_int">int</string>
+    <string name="menu_nombrebd">Database Name</string>
+    <string name="menu_ip">IP</string>
+    <string name="menu_puerto">Port</string>
+    <string name="menu_usuario">User</string>
+    <string name="menu_password">Password</string>
+    <string name="btn_preferencias">Reset</string>
+    <string name="menu_preferencias_titulo">Preferences</string>
+    <string name="txtSelecDocumento">Document</string>
+    <string name="txtSelectImagen">Image</string>
+    <string name="txtSelectAudio">Audio</string>
+    <string name="txtSelectVideo">Video</string>
+    <string name="btnModificar">Modify</string>
+    <string name="btnEliminar">Delete</string>
+    <string name="stEstadisticas">Statistics</string>
+    <string name="stcantTareas">Number of tasks:</string>
+    <string name="stpromedio">Average progress:</string>
+    <string name="stFinalizadas">Finished tasks:</string>
+    <string name="stVencidas">Overdue tasks:</string>
+    <string name="stTituloEditTarea">Edit Task</string>
+    <string name="txtArchivos">Files</string>
+    <string name="txtFechaModificacion">"Modification date: "</string>
+    <string name="txtSizeArchivo">"File size: "</string>
+    <string name="txtAlmacenamiento">"Storage: "</string>
+    <string name="txtInterno">"Internal"</string>
+    <string name="txtSD">"SD"</string>
+    <string name="stUri">File path:</string>
+    <string name="stPreferencias">Settings</string>
+    <string name="selectMedia">Select</string>
+    <string name="menuAbrir">Open</string>
+    <string name="menuDetalle">Details</string>
+    <string name="noGrabacion">No record available</string>
+    <string name="tituloDocumentos">Documents</string>
+    <string name="noEncontradoDoc">No application found to open the document</string>
+</resources>
+

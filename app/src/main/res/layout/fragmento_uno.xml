@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- TITULO -->
+    <TextView
+        android:id="@+id/tvIntroducirTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="32dp"
+        android:text="@string/stIntroducirTitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/etTitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:clickable="true"
+        android:ems="12"
+        android:hint="@string/blank"
+        android:inputType="text"
+        android:maxLines="1"
+        android:minHeight="48dp"
+        android:theme="@style/textos"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tvIntroducirTitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvIntroducirTitulo" />
+
+    <!-- FECHA DE CREACIÓN -->
+    <TextView
+        android:id="@+id/tvFechaCreacion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/stFechaCreacion"
+        app:layout_constraintStart_toStartOf="@id/tvIntroducirTitulo"
+        app:layout_constraintTop_toBottomOf="@id/etTitulo" />
+
+    <EditText
+        android:id="@+id/etFechaCreacion"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:clickable="true"
+        android:ems="10"
+        android:focusable="false"
+        android:hint="@string/stFecha"
+        android:inputType="date"
+        android:maxLines="1"
+        android:minHeight="48dp"
+        android:theme="@style/textos"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tvFechaCreacion"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvFechaCreacion" />
+
+    <!-- FECHA OBJETIVO -->
+    <TextView
+        android:id="@+id/tvFechaObjetivo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/stFechaObjetivo"
+        app:layout_constraintStart_toStartOf="@id/tvFechaCreacion"
+        app:layout_constraintTop_toBottomOf="@id/etFechaCreacion" />
+
+    <EditText
+        android:id="@+id/etFechaObjetivo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:clickable="true"
+        android:ems="10"
+        android:focusable="false"
+        android:hint="@string/stFecha"
+        android:inputType="date"
+        android:maxLines="1"
+        android:minHeight="48dp"
+        android:theme="@style/textos"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tvFechaObjetivo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvFechaObjetivo" />
+
+    <!-- SPINNER DE PROGRESO -->
+    <TextView
+        android:id="@+id/tvProgreso"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/stProgreso"
+        app:layout_constraintStart_toStartOf="@id/tvFechaObjetivo"
+        app:layout_constraintTop_toBottomOf="@id/etFechaObjetivo" />
+
+    <Spinner
+        android:id="@+id/spProgreso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:clickable="true"
+        android:minHeight="48dp"
+        android:theme="@style/progreso"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tvProgreso"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvProgreso" />
+
+    <!-- PRIORITARIA -->
+    <CheckBox
+        android:id="@+id/chkPrioritaria"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:clickable="true"
+        android:text="@string/stPrioritaria"
+        android:theme="@style/textos"
+        app:layout_constraintStart_toStartOf="@id/tvProgreso"
+        app:layout_constraintTop_toBottomOf="@id/spProgreso" />
+
+    <!-- BOTÓN SIGUIENTE -->
+    <LinearLayout
+        android:id="@+id/layoutBotones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        app:layout_constraintTop_toBottomOf="@+id/chkPrioritaria"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <Button
+            android:id="@+id/btCancelar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:backgroundTint="@color/btColor"
+            android:text="@string/stCancelar"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_weight="1"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <Button
+            android:id="@+id/btSiguiente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:backgroundTint="@color/btColor"
+            android:text="@string/btSiguiente"
+            android:textColor="@color/white"
+            android:layout_weight="1"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

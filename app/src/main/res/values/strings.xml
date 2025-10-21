@@ -1,0 +1,126 @@
+<resources>
+    <string name="blank">Introduzca un valor</string>
+    <string name="app_name">TrassTarea</string>
+    <string name="txBienvenida">Tus tareas, tu ritmo, tu éxito</string>
+    <string name="btEmpezar">EMPEZAR</string>
+    <string name="trasstarea">TrassTarea</string>
+    <string name="tvTextoDias">días</string>
+    <string name="tvQuedan">Quedan:</string>
+    <string name="itAcerca">Acerca de...</string>
+    <string name="itSalir">Salir</string>
+    <string name="itTarea">Añadir Tarea</string>
+    <string name="stNombreCentro">I.E.S. Trassierra</string>
+    <string name="stAutor">Autor: José Antonio Carrillo Huete</string>
+    <string name="stAnio">2023</string>
+    <string name="stTituloAddTarea">Añadir Tarea</string>
+    <string name="stIntroducirTitulo">"Título: "</string>
+    <string name="stFechaCreacion">"Fecha de creación: "</string>
+    <string name="stFechaObjetivo">"Fecha objetivo: "</string>
+    <string name="stProgreso">"Progreso: "</string>
+    <string name="stFecha">"dd/mm/aaaa"</string>
+
+
+    <string-array name="progresoArray">
+        <item>No iniciada</item>
+        <item>Iniciada</item>
+        <item>Avanzada</item>
+        <item>Casi finalizada</item>
+        <item>Finalizada</item>
+    </string-array>
+
+
+    <string name="stPrioritaria">"Prioritaria"</string>
+    <string name="btSiguiente">"Siguiente "</string>
+    <string name="menuDescripcion">Detalle</string>
+    <string name="menuEditar">Editar</string>
+    <string name="menuBorrar">Borrar</string>
+    <string name="btnCerrar">Cerrar</string>
+    <string name="stTituloBorrado">Borrar tarea</string>
+    <string name="stConfirmar">Confirmar</string>
+    <string name="msgConfirmar">¿Está seguro de que quiere eliminar la tarea?</string>
+    <string name="stCancelar">Cancelar</string>
+    <string name="stAceptar">Aceptar</string>
+    <string name="stEliminada">Tarea eliminada: </string>
+    <string name="excNoImplementado">debe implementar OnTareaGuardarListener</string>
+
+    <!-- MENU EMERGENTE -->
+
+
+    <!-- MENSAJES LANZADOS -->
+    <string name="msgFaltaTitulo">Debe introducir el título de la tarea</string>
+    <string name="msgFaltaFechaObjetivo">Debe introducir una fecha objetivo para la tarea</string>
+    <string name="msgFaltaDescripcion">Debe añadir una descripción a la tarea</string>
+    <string name="msgFechaInvalida">la fecha objetivo no puede ser anterior a la fecha de creación</string>
+    <string name="msgGuardadoCorrecto">datos guardados correctamente</string>
+    <string name="msgSinTareasDisponibles">No hay tareas disponibles</string>
+    <string name="msgDespedida">Hasta pronto!</string>
+    <string name="btVolver">Volver</string>
+    <string name="btGuardar">Guardar</string>
+    <string name="title_activity_preferencias">Preferencias</string>
+
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+    <string name="catVisualizacion">Visualización</string>
+    <string name="catOrdenacion">Ordenación</string>
+    <string name="catAlmacenamiento">Almacenamiento</string>
+    <string name="catBDExterna">Base de datos externa</string>
+    <string name="menuSwitchTema">Tema</string>
+    <string name="menuSwitchClaro">Claro</string>
+    <string name="menuSwitchOscuro">Oscuro</string>
+    <string name="menuChkContraste">Alto Contraste</string>
+    <string name="menuTamFuente">Tamaño de la Fuente</string>
+    <string name="menuCriterio">Criterio de Ordenación</string>
+    <string name="menu_orden">Orden</string>
+    <string name="menu_orden_asc">Asc</string>
+    <string name="menu_orden_desc">Desc</string>
+    <string name="menu_sd">Tarjeta SD</string>
+    <string name="menu_limpieza">Limpieza de Archivos</string>
+    <string name="menu_bd">Base de Datos</string>
+    <string name="menu_bd_ext">ext</string>
+    <string name="menu_bd_int">int</string>
+    <string name="menu_nombrebd">Nombre Base de Datos</string>
+    <string name="menu_ip">IP</string>
+    <string name="menu_puerto">Puerto</string>
+    <string name="menu_usuario">Usuario</string>
+    <string name="menu_password">Contraseña</string>
+    <string name="btn_preferencias">Restablecer</string>
+    <string name="menu_preferencias_titulo">Preferencias</string>
+    <string name="txtSelecDocumento">Documento</string>
+    <string name="txtSelectImagen">Imagen</string>
+    <string name="txtSelectAudio">Audio</string>
+    <string name="txtSelectVideo">Video</string>
+    <string name="btnModificar">Modificar</string>
+    <string name="btnEliminar">Eliminar</string>
+    <string name="stEstadisticas">Estadísticas</string>
+    <string name="stcantTareas">Cantidad de tareas:</string>
+    <string name="stpromedio">Promedio del progreso:</string>
+    <string name="stFinalizadas">Tareas finalizadas:</string>
+    <string name="stVencidas">Tareas vencidas:</string>
+    <string name="stTituloEditTarea">Editar Tarea</string>
+    <string name="txtArchivos">Archivos</string>
+    <string name="txtFechaModificacion">"Fecha de modificación: "</string>
+    <string name="txtSizeArchivo">"Tamaño del archivo: "</string>
+    <string name="txtAlmacenamiento">"Almacenamiento: "</string>
+    <string name="txtInterno">"Interno"</string>
+    <string name="txtSD">"SD"</string>
+    <string name="stUri">Ruta del archivo:</string>
+    <string name="stPreferencias">Preferencias</string>
+    <string name="selectMedia">Seleccionar</string>
+    <string name="menuAbrir">Abrir</string>
+    <string name="menuDetalle">Detalle</string>
+    <string name="noGrabacion">No hay grabación para reproducir</string>
+    <string name="tituloDocumentos">Documentos</string>
+    <string name="noEncontradoDoc">No se ha encontrado ninguna aplicación para abrir el documento</string>
+</resources>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:backgroundTintMode="src_in"
+    android:padding="16dp"
+    android:layout_margin="4dp"
+    android:theme="@style/vistaTarea">
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+
+        android:paddingVertical="3dp"
+        android:text="Título de la tarea"
+        android:theme="@style/elementosView"
+        app:drawableLeftCompat="@android:drawable/btn_star_big_off" />
+
+    <ProgressBar
+        android:id="@+id/pbProgreso"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTitulo"
+        android:layout_alignParentStart="true"
+        android:layout_marginEnd="20dp"
+        android:theme="@style/elementosView" />
+
+    <TextView
+        android:id="@+id/tvFecha"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTitulo"
+        android:layout_toEndOf="@id/pbProgreso"
+        android:gravity="center_horizontal|center_vertical"
+        android:paddingStart="16dp"
+        android:text="dd/mm/aaaa"
+        android:theme="@style/elementosView"
+        tools:ignore="RtlSymmetry" />
+
+    <TextView
+        android:id="@+id/tvQuedan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTitulo"
+        android:layout_toEndOf="@id/tvFecha"
+        android:gravity="right|center_vertical"
+        android:paddingLeft="16dp"
+        android:text="@string/tvQuedan"
+        android:theme="@style/elementosView"
+        tools:ignore="RtlHardcoded,RtlSymmetry" />
+
+    <TextView
+        android:id="@+id/tvDias"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTitulo"
+        android:layout_toEndOf="@id/tvQuedan"
+        android:gravity="center_horizontal|center_vertical"
+        android:paddingStart="16dp"
+        android:text="00"
+        android:theme="@style/elementosView"
+        tools:ignore="RtlSymmetry" />
+
+    <TextView
+        android:id="@+id/tvTextoDias"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTitulo"
+        android:layout_toEndOf="@id/tvDias"
+        android:paddingStart="16dp"
+        android:text="@string/tvTextoDias"
+        android:theme="@style/elementosView"
+        tools:ignore="RtlSymmetry" />
+</RelativeLayout>
+

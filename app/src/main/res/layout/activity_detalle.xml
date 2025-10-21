@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/detalle"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/menuDescripcion"
+        android:theme="@style/textosDestacados" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="16dp"
+        android:layout_weight="1"
+        android:scrollbarAlwaysDrawVerticalTrack="true"
+        android:scrollbarStyle="outsideInset"
+        android:scrollbars="vertical"
+        android:theme="@style/Base.Theme.Carrillo_Huete_JoseAntonio_PMDM02_Tarea">
+
+        <EditText
+            android:id="@+id/etDetDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            android:ems="10"
+            android:enabled="false"
+            android:gravity="start|top"
+            android:hint="@string/blank"
+            android:inputType="textMultiLine"
+            android:minLines="5"
+            android:theme="@style/textos" />
+    </ScrollView>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="8dp"
+        android:layout_weight="3"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:theme="@style/vistaTarea">
+
+        <ImageView
+            android:id="@+id/imgDoc"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_margin="10dp"
+            android:theme="@style/Base.Theme.Carrillo_Huete_JoseAntonio_PMDM02_Tarea"
+            app:srcCompat="@drawable/icono_documento" />
+
+        <ImageView
+            android:id="@+id/imgImg"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_margin="10dp"
+            android:theme="@style/Base.Theme.Carrillo_Huete_JoseAntonio_PMDM02_Tarea"
+            app:srcCompat="@drawable/icono_imagen" />
+
+        <ImageView
+            android:id="@+id/imgAud"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_margin="10dp"
+            android:theme="@style/Base.Theme.Carrillo_Huete_JoseAntonio_PMDM02_Tarea"
+            app:srcCompat="@drawable/icono_audio" />
+
+        <ImageView
+            android:id="@+id/imgVid"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_margin="10dp"
+            android:theme="@style/Base.Theme.Carrillo_Huete_JoseAntonio_PMDM02_Tarea"
+            app:srcCompat="@drawable/icono_video" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+
+        <Button
+            android:id="@+id/btDetCerrar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/btColor"
+            android:text="@string/btnCerrar"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            tools:ignore="RtlCompat" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,43 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Carrillo_Huete_JoseAntonio_PMDM02_Tarea" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:backgroundTint">@color/oscColor</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColorSecondary">@color/white</item>
+        <item name="android:iconTint">@color/white</item>
+    </style>
+
+    <style name="colorIconos" parent="Base.Theme.Carrillo_Huete_JoseAntonio_PMDM02_Tarea">
+        <item name="android:tint">@color/white</item>
+    </style>
+
+    <!-- tema para los Edit Layout y otros elementos -->
+    <style name="textos" parent="Base.Theme.Carrillo_Huete_JoseAntonio_PMDM02_Tarea">
+        <item name="android:backgroundTint">@color/btColor</item>
+        <item name="android:background">@drawable/borde_tarea</item>
+        <item name="android:backgroundTintMode">screen</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:padding">10dp</item>
+    </style>
+
+    <!-- tema para textos destacados como títulos -->
+    <style name="textosDestacados" parent="Base.Theme.Carrillo_Huete_JoseAntonio_PMDM02_Tarea">
+        <item name="android:backgroundTint">@color/white</item>
+        <item name="android:fontFamily">casual</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="elementosView" parent="Base.Theme.Carrillo_Huete_JoseAntonio_PMDM02_Tarea">
+    </style>
+    <style name="progreso" parent="elementosView">
+        <item name="android:backgroundTint">@color/btColor</item>
+        <item name="android:backgroundTintMode">add</item>
+    </style>
+    <style name="vistaTarea" parent="Base.Theme.Carrillo_Huete_JoseAntonio_PMDM02_Tarea">
+        <item name="android:background">@drawable/borde_tarea</item>
+        <item name="android:backgroundTint">@color/white</item>
+    </style>
+
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="btColor">#AC0000</color>
+    <color name="oscColor">#1B1B1B</color>
+    <color name="fondoClaro">#F1F1F1</color>
+    <color name="icono_claro">#FF000000</color>
+    <color name="icono_oscuro">#FFFFFFFF</color>
+    <color name="texto_contraste">#FFE606</color>
+</resources>
